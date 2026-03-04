@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ECommerceOOP.ECommerceOOP.Domain.Customers
+﻿namespace ECommerceOOP.Domain.Customers
 {
-    internal class PermiumCustomer
+    public class PremiumCustomer : ICustomer
     {
+        public string Name { get; }
+        public PremiumCustomer(string name) => Name = name;
+        public decimal GetDiscount(decimal total) => total * 0.10m; // 10% discount
     }
 }
